@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing:border-box ;
+    }
+    .container{
+     background-color: #F2F4F7;
+     min-height: 100vh  ;
+     font-family: sans-serif;
+     font-optical-sizing: auto;
+     font-style: normal;
+     font-variation-settings: wdth 100 ,YTLC 500;
+    }
+    .inner-container{
+       max-width: 65%;
+       margin: 0 auto;
+       display: flex;
+       align-items: center;
+       transform: translateY(8rem);
+       justify-content: space-around;
+       gap: 3.5rem;
+       padding: 1.8rem;
+    }
+    .box1{
+     transform: translateY(-5rem);
+    }
+    .box1 p{
+     font-size: 45px;
+     font-family: sans-serif;
+     font-optical-sizing: auto;
+     font-style: normal;
+      font-variation-settings: slnt 0,wdth 100;
+    }
+    .box1 img{
+      left: -21px;
+      position: relative;
+    }
+    .box1 p span{
+     font-size: 25px;
+     display: block;
+    }
+    .box2-container div input{
+       width: 22rem;
+       height: 3rem;
+       margin-bottom: 1rem;
+       padding: 6px;
+       font-size: 17px;
+       color: rgba(0,0,0,0.466);
+       border-radius: 4.5px;
+       border: 1.5 solid rgba(0,0,0,0.285);
+    }
+    .box2-container div input:focus{
+       outline: none;
+       border: 1.6px solid #0D6BFB;
+       box-shadow: 4px 8px 13px #0d6cfb3d;
+    }
+    .box2-container{
+background-color: white;
+padding: 1.3rem;
+border-radius: 1.3px;
+    }
+    .Btn button{
+     width: 22rem;
+     height: 3rem;
+     padding: 6px;
+     margin-bottom: 1rem;
+     border-radius: 4.5px;
+     outline: none;
+     border: none;
+     background-color:#0D6BFB;
+     color: white;
+     font-size: 20px;
+     font-weight: 600;
+     cursor: pointer;
+     animation: animate 3s 1;
+    }
+   .Btn p{
+    text-align: center;
+    cursor: pointer;
+    color: #0D6BFB;
+    }
+    .Btn p :hover{
+      text-decoration: underline;
+      animation: animate 3s 1;
+    }
+    .create{
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1.8rem;
+        margin-bottom: 1.4rem;
+    }
+    .create button{
+    width: 17rem;
+    height: 3rem;
+    margin-bottom: 1rem;
+    padding: 6px;
+     background-color: #478724;
+     color: white;
+     font-size: 16px;
+     font-weight: 600;
+     border-radius: 4.5px;
+     outline: none;
+     border: none;
+     cursor: pointer;
+    }
+    .create button :hover{
+     background-color: #478724;
+    }
+    .underline{
+     background-color:rgba(0,0,0,0.24) ;
+     height: 1.3px;
+     width: 100%;
+     margin-top: 12px;
+    }
+    .create2 button{
+  outline: none;
+  border: none;
+  background-color: transparent;
+  text-decoration: underline;
+  cursor: pointer;
+  font-weight: 700;
+    }
+    .create2{
+   margin-top: 2.5rem;
+   text-align: center;
+    }
+</style>
+<body>
+    <div class="container">
+    <div class="inner-container">
+    <div class="box1">
+        <p><img src="/image/FB.png" alt=""><span>
+            Facebook helps you connect and share with the people in your life.
+        </span></p>
+     </div>
+         <div class="box2">
+            <div class="box2-container">
+                <div>
+                    <input type="text" placeholder="Email or phone number">
+                </div>
+                <div>
+                    <input type="password" placeholder="password">
+                </div>
+                <div class="Btn">
+                 <button>Log in</button>
+                 <p>
+                    forgetten password
+                 </p>
+                 <div class="underline">
+
+                 </div>
+                </div>
+                <div class="create">
+                    <button>
+                        create new account
+                    </button>
+                </div>
+            </div>
+            <div class="create2">
+         <p> <button> create a page</button> for a celebrity, brand or business.</p>
+            </div>
+         </div>
+    </div>
+    </div>
+    
+</body>
+</html>

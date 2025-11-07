@@ -1,0 +1,130 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.Nav{
+display: flex;
+max-width: 94%;
+margin: 0 auto;
+align-items: center;
+gap: 22px;
+transform: translateY(.9rem);
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.logo img{
+width: 6rem;
+}
+.menu{
+display: flex;
+align-items: center;
+color: rgba(0, 0, 0, 0.641);
+
+gap: 18px;
+font-size: 17px;
+}
+.menu ul, .actions{
+display: flex;
+gap: 15px;
+}
+.menu ul li{
+list-style: none;
+}
+.menu input{
+width:21.5rem;
+height: 2.8rem;
+border-radius: 25px;
+border: 1px solid rgba(0, 0, 0, 0.355);
+padding-left: 10px;
+color: rgba(0, 0, 0, 0.255);
+
+}
+.menu input:focus{
+outline: none;
+border: 1.5px solid #6d28d2;
+}
+.cart img{
+width: 30px;
+}
+.actions button{
+border:none;
+width: 90px;
+height: 36px;
+cursor: pointer;
+}
+.actions div:nth-of-type(1) button{
+border: 1px solid #6d28d2;
+color: #6d28d2;
+background-color: white;
+font-weight: 600;
+border-radius: 5px;
+}
+.actions div:nth-of-type(2) button{
+border: 1px solid #6d28d2;
+background-color: #6d28d2;
+color: white;
+font-weight: 600;
+border-radius: 5px;
+}
+
+/* Responsivesnes Start */
+@media (max-width:1200px){
+.menu input{
+display: none;
+}
+.actions button{
+max-width: 90px;
+}
+.Nav{
+justify-content: space-between;
+gap: 2px;
+}
+}
+@media only screen and (max-width:850px){
+    .menu{
+        font-size: 14px;
+    }
+    .logo img{
+        width: 4.5rem;
+    }
+}
+@media only screen and (max-width:755px){
+.actions button{
+  font-size: 13px;
+}
+.menu ul{
+    flex-wrap: wrap;
+    margin-bottom: -2rem;
+}
+
+}
+@media only screen and (max-width:727px){
+.actions button{
+display: none;
+}
+
+.menu input{
+    display: block;
+    width: 16rem;
+    margin-top: 2px;
+}
+.ex{
+    display: none;
+}
+#tech{
+    display: none;
+
+}
+    .menu ul{
+        transform: translateY(-.5rem);
+    }
+
+}
+@media only screen and (max-width:671px){
+.menu ul{
+display: none;
+}
+.Nav{
+    justify-content:space-around;
+}
+}

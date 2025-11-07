@@ -1,0 +1,273 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+              :root {
+        --bs-body-bg: black;
+        --bs-body-color: white; /* You may need to adjust text color for contrast */
+              }
+        *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        }
+   
+    
+        .nav{
+        display: flex;
+        align-items: center;
+        margin: 0 auto;
+        max-width: 75%;
+        justify-content: space-between;
+        transform: translateY(1rem);
+        }
+        .nav  img{
+        width: 20%;
+        /* position: ; */
+        }
+        .nav div button{
+        background-color: #e50914;
+        color: white;
+        width: 6rem;
+        height: 2.5rem;
+        font-size: 15px;
+        border: none;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 700;
+        border-radius: 5%;
+        cursor: pointer;
+
+        }
+        .nav div button:hover{
+        background-color: #fe0512;
+        }
+        .NavAll{
+        background-image: url(/image//ppp1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        min-height: 90vh;
+        /* position: relative; */
+
+
+        }
+        .NavBody{
+        z-index: 100000;
+        position: relative;
+        }
+        .overlay{
+        z-index: 100;
+        position: absolute;
+        min-height: 100vh;
+        transform: translateY(-33rem);
+        width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.619));
+        }
+        .all{
+
+        text-align:center ;
+        transform: translateY(5rem);
+        /* font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif; */
+        }
+        .allText{
+        font-size: 25px;
+        font-weight: 900;
+        margin: 0 auto;
+        max-width: 50%;
+        font-family: "Archivo Black", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        color: #ffff;
+        }
+        .inText p{
+        font-size: 18px;
+        font-weight: 900;
+        color: #ffff;
+        margin: 0 auto;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-top: 1rem;
+        span{
+        display: block;
+        font-size: 16.5px;
+        font-weight: 600;
+        margin-top: 1.7rem;
+        }
+        }
+        .user{
+        transform: translateY(.8rem);
+
+        input{
+        width:28%;
+        height: 3.5rem;
+        padding-left: 10px;
+        background: rgba(0, 0, 0, 0.553) ;
+        color: white;
+        border: 1px solid white;
+        font-size: 17px;
+        /* padding: 1rem 3rem; */
+        }
+        button{
+        background-color: #e50914;
+        position: relative;
+        width:18%;
+        height: 3.5rem;
+        color: white;
+        font-weight: 700;
+        border: none;
+        font-family: "Archivo Black", sans-serif;
+        left: 1rem;
+        font-size: 18.5px;
+        cursor: pointer;
+        }
+
+        }
+        #error{
+        color:red;
+        font-size: 16px;
+        position: relative;
+        z-index: 10000;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        /* transform: translateY(2rem); */
+        display: none;
+        }
+        .section2{
+       background-color: black;
+        padding-bottom: 3rem;
+        color: white;
+        padding-top: 3rem;
+        font-family: Arial, Helvetica, sans-serif;
+
+        }
+        .section2-inner{
+        max-width:75%;
+        margin: 0 auto;
+        }
+        .section2-inner-new{
+        display: flex;
+        transform: translateY(2.5rem);
+        justify-content: space-between;
+        }
+        .section2-text{
+        font-size: 18px;
+        }
+        .section2-inner-new div:hover{
+        cursor:pointer;
+        transform: scale(1.09);
+        transition-duration: .8s;
+
+        }
+        .section2-inner-new div img{
+        border-radius: 10px;
+
+        }
+        /* Section3 */
+        .section3{
+        background-color: black;
+        padding-bottom: 3rem;
+        color: white;
+        padding-top: 3rem;
+        font-family: Arial, Helvetica, sans-serif;
+
+        }
+        .section3-inner{
+        max-width:75%;
+        margin: 0 auto;
+        }
+        .section3-inner-new{
+        display: flex;
+        transform: translateY(1.8rem);
+        gap: 1rem
+        }
+        .section3-text{
+        font-size: 18px;
+        }
+
+        .section3-inner-new div{
+        background:linear-gradient(#1b1e3d,#201220);
+        padding: 2rem 1rem;
+        min-height: 50vh;
+        width: 30%;
+        border-radius: 10px;
+        }
+        .section3-inner-new div img{
+        border-radius: 10px;
+
+        }
+        .section3-inner-new div p{
+        font-size: 23.5px;
+
+        }
+        .section3-inner-new div p span{
+        display: block;
+        font-size: 17px;
+        margin-top: 1rem;
+        color: rgba(255, 255, 255, 0.548);
+        }
+        .section-4{
+
+         /* transform: translateY(3rem); */
+         background-color:black;
+         padding-top: 1rem;
+         padding-bottom: 5rem;
+        }
+             .section-4-inner{
+        max-width:75%;
+         margin: 0 auto;
+    
+        }
+        .accordion-item{
+                margin-bottom: 10px;
+                color: white;
+        }
+        .accordion-button{
+                color: white;
+        }
+        .section5{
+        padding-top: 4rem;
+        font-family: Arial, Helvetica, sans-serif;
+         transform: translateY(3rem);
+        }
+        .section5-inner{
+                    display: flex;
+           margin: 0 auto;
+           max-width: 75%;
+           gap: 5rem;
+           line-height:2rem ;
+           font-size: 13px;
+           cursor: pointer;
+        }
+        .inText5{
+        text-align: center;
+        transform: translateY(3rem);
+        }
+         .inText5-inner{
+        font-size: 15px;
+        font-weight: 500;
+        color: #ffff;
+        margin: 0 auto;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin-top: 2rem;
+        }
+        .user-5{
+        margin: 0 auto;
+        input{
+        width:28%;
+        height: 3rem;
+        padding-left: 10px;
+        background: rgba(0, 0, 0, 0.553) ;
+        color: white;
+        border: 1px solid white;
+        font-size: 17px;
+        }
+        button{
+        background-color: #e50914;
+        position: relative;
+        width:18%;
+        height: 3rem;
+        color: white;
+        font-weight: 700;
+        border: none;
+        font-family: "Archivo Black", sans-serif;
+        left: 1rem;
+        font-size: 18.5px;
+        cursor: pointer;
+        }
+
+        }
